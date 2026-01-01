@@ -1,0 +1,69 @@
+# auth:
+#   enabled: true
+#   rootUser: root
+#   rootPassword: "root"
+
+# shards: 2
+
+# configsvr:
+#   replicaCount: 3
+#   mongodbExtraFlags:
+#     # because docker may be offline for a while
+#     - "--setParameter rollbackTimeLimitSecs=10000000"
+
+# mongos:
+#   replicaCount: 3
+
+# shardsvr:
+#   dataNode:
+#     replicaCount: 3
+  
+#   persistence:
+#     size: 8Gi
+  
+#   arbiter:
+#     replicaCount: 0
+
+# metrics:
+#   enabled: true
+#   podMonitor:
+#     enabled: true
+#     namespace: monitoring
+
+auth:
+  enabled: true
+  rootUser: root
+  rootPassword: "root"
+
+shards: 2
+
+configsvr:
+  replicaCount: 3
+  mongodbExtraFlags:
+    - "--setParameter rollbackTimeLimitSecs=10000000"
+
+mongos:
+  replicaCount: 3
+
+shardsvr:
+  dataNode:
+    replicaCount: 3
+  persistence:
+    size: 8Gi
+  arbiter:
+    replicaCount: 0
+
+image:
+  registry: docker.io
+  repository: bitnamilegacy/mongodb-sharded
+  tag: 7.0.4-debian-11-r2
+
+metrics:
+  enabled: true
+  podMonitor:
+    enabled: true
+    namespace: monitoring
+  image:
+    registry: docker.io
+    repository: bitnamilegacy/mongodb-exporter
+    tag: 0.40.0-debian-11-r1

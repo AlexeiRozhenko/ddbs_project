@@ -1,0 +1,12 @@
+export const DB = "database",
+    SHARD1TAG = "DBMS1",
+    SHARD2TAG = "DBMS2",
+    SHARD1KEY = 'mongodb-mongodb-sharded-shard-0',
+    SHARD2KEY = 'mongodb-mongodb-sharded-shard-1',
+    USERS = "users",
+    ARTICLES = "articles",
+    ARTICLES_SCIENCE = "articles_science",
+    READS = "reads",
+    BE_READS = "beReads",
+    BE_READS_SCIENCE = "be_reads_science",
+    POPULAR_RANK = "popular_rank";

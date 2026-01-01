@@ -1,0 +1,4 @@
+[submodule "monitoring/kube-prometheus"]
+	path = monitoring/kube-prometheus
+	url = https://github.com/prometheus-operator/kube-prometheus.git
+
